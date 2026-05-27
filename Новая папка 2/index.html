@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЕАЭО — Еуразиялық Экономикалық Одақ Платформасы</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-emblem">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="18" stroke="#C9A84C" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="12" stroke="#C9A84C" stroke-width="1"/>
+          <path d="M20 2 L20 38 M2 20 L38 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+          <path d="M8 8 L32 32 M32 8 L8 32" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main" data-key="logo_main">ЕАЭО</span>
+        <span class="logo-sub" data-key="logo_sub">Платформа</span>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#about" data-key="nav_about">Біз туралы</a></li>
+      <li><a href="#goals" data-key="nav_goals">Мақсаттар</a></li>
+      <li><a href="#conferences" data-key="nav_conferences">Конференциялар</a></li>
+      <li><a href="#projects" data-key="nav_projects">Жобалар</a></li>
+      <li><a href="#vacancies" data-key="nav_vacancies">Вакансиялар</a></li>
+      <li><a href="#volunteers" data-key="nav_volunteers">Волонтерлар</a></li>
+      <li><a href="#diplomats" data-key="nav_diplomats">Жас дипломаттар</a></li>
+      <li><a href="#digital" data-key="nav_digital">Цифрлық интеграция</a></li>
+      <li><a href="#why" data-key="nav_why">Маңыздылығы</a></li>
+      <li><a href="#calendar" data-key="nav_calendar">Күнтізбе</a></li>
+      <li><a href="#startup" data-key="nav_startup">Стартаптар</a></li>
+      <li><a href="#partners" data-key="nav_partners">Серіктестер</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="kk">ҚАЗ</button>
+        <button class="lang-btn" data-lang="ru">РУС</button>
+        <button class="lang-btn" data-lang="en">ENG</button>
+        <button class="lang-btn" data-lang="ky">КЫР</button>
+        <button class="lang-btn" data-lang="be">БЕЛ</button>
+      </div>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-map"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge" data-key="hero_badge">Еуразиялық Экономикалық Одақ</div>
+    <h1 class="hero-title">
+      <span class="hero-title-line" data-key="hero_title1">Unity</span>
+      <span class="hero-title-line gold" data-key="hero_title2">Hub</span>
+    </h1>
+    <p class="hero-desc" data-key="hero_desc">5 мемлекет · 1 мақсат · Шексіз мүмкіндіктер</p>
+    <div class="hero-flags">
+      <div class="flag-item"><span class="flag">🇰🇿</span><span data-key="flag_kz">Қазақстан</span></div>
+      <div class="flag-item"><span class="flag">🇷🇺</span><span data-key="flag_ru">Ресей</span></div>
+      <div class="flag-item"><span class="flag">🇧🇾</span><span data-key="flag_by">Беларусь</span></div>
+      <div class="flag-item"><span class="flag">🇦🇲</span><span data-key="flag_am">Армения</span></div>
+      <div class="flag-item"><span class="flag">🇰🇬</span><span data-key="flag_kg">Қырғызстан</span></div>
+    </div>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-gold" data-key="btn_projects">Жобаларды қарау</a>
+      <a href="#vacancies" class="btn btn-outline" data-key="btn_vacancies">Вакансиялар</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span data-key="scroll_down">Төмен</span>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-num" data-count="183">0</span><span class="stat-unit">М+</span>
+      <span class="stat-label" data-key="stat1">Халық</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="20">0</span><span class="stat-unit">М+км²</span>
+      <span class="stat-label" data-key="stat2">Аумақ</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="5">0</span><span class="stat-unit"></span>
+      <span class="stat-label" data-key="stat3">Мемлекет</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="124">0</span><span class="stat-unit">+</span>
+      <span class="stat-label" data-key="stat4">Белсенді жобалар</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about section-white" id="about">
+  <div class="container">
+    <div class="section-tag" data-key="about_tag">Біз туралы</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title" data-key="about_title">ЕАЭО Платформасы дегеніміз не?</h2>
+        <p data-key="about_p1">ЕАЭО Платформасы — Еуразиялық Экономикалық Одақтың 5 мемлекетінің азаматтарын біріктіретін цифрлық кеңістік. Мұнда сіз өз жобаңызды ұсына аласыз, серіктестер тауып аласыз және нақты нәтижеге жете аласыз.</p>
+        <p data-key="about_p2">Жас дипломаттар, кәсіпкерлер, ғалымдар, волонтерлар және саясаткерлер — бәрі осында бір алаңда кездеседі. Біздің мақсат — ынтымақтастықты дамыту және ортақ болашақ құру.</p>
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">🌐</div>
+            <div>
+              <strong data-key="feat1_title">Ашық платформа</strong>
+              <p data-key="feat1_desc">Барлық мүше мемлекеттерге қолжетімді</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🤝</div>
+            <div>
+              <strong data-key="feat2_title">Ынтымақтастық</strong>
+              <p data-key="feat2_desc">Жобалар мен бастамалар үшін ортақ кеңістік</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🚀</div>
+            <div>
+              <strong data-key="feat3_title">Даму мүмкіндіктері</strong>
+              <p data-key="feat3_desc">Практика, вакансия, волонтерлық</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-card main-card">
+          <div class="card-header">
+            <span class="card-dot green"></span>
+            <span class="card-dot yellow"></span>
+            <span class="card-dot red"></span>
+          </div>
+          <div class="card-body">
+            <div class="card-stat-row">
+              <span data-key="card_projects">Жобалар</span>
+              <span class="card-val">124</span>
+            </div>
+            <div class="card-bar"><div class="card-bar-fill" style="width:78%"></div></div>
+            <div class="card-stat-row">
+              <span data-key="card_vacancies">Вакансиялар</span>
+              <span class="card-val">89</span>
+            </div>
+            <div class="card-bar"><div class="card-bar-fill" style="width:55%"></div></div>
+            <div class="card-stat-row">
+              <span data-key="card_volunteers">Волонтерлар</span>
+              <span class="card-val">341</span>
+            </div>
+            <div class="card-bar"><div class="card-bar-fill" style="width:90%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GOALS ========== -->
+<section class="goals section-light" id="goals">
+  <div class="container">
+    <div class="section-tag" data-key="goals_tag">Мақсаттар</div>
+    <h2 class="section-title center" data-key="goals_title">Алдағы жоспарлар</h2>
+    <p class="section-sub center" data-key="goals_sub">2025–2030 жылдарға арналған стратегиялық бағыттар</p>
+    <div class="goals-grid">
+      <div class="goal-card">
+        <div class="goal-num">01</div>
+        <h3 data-key="goal1_title">Сандық экономика</h3>
+        <p data-key="goal1_desc">ЕАЭО мемлекеттерінде бірыңғай цифрлық кеңістік құру, электрондық саудани дамыту және IT-инфрақұрылымды нығайту.</p>
+        <div class="goal-progress">
+          <div class="goal-bar" style="--w:65%"></div>
+          <span>65%</span>
+        </div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">02</div>
+        <h3 data-key="goal2_title">Жасыл экономика</h3>
+        <p data-key="goal2_desc">Экологиялық таза технологияларды енгізу, жаңартылатын энергия көздерін дамыту және "жасыл" стандарттарды қабылдау.</p>
+        <div class="goal-progress">
+          <div class="goal-bar" style="--w:42%"></div>
+          <span>42%</span>
+        </div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">03</div>
+        <h3 data-key="goal3_title">Білім беру</h3>
+        <p data-key="goal3_desc">Бірыңғай білім беру кеңістігін қалыптастыру, академиялық ұтқырлықты арттыру және біліктілікті өзара тану.</p>
+        <div class="goal-progress">
+          <div class="goal-bar" style="--w:78%"></div>
+          <span>78%</span>
+        </div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">04</div>
+        <h3 data-key="goal4_title">Инфрақұрылым</h3>
+        <p data-key="goal4_desc">Көлік дәліздерін дамыту, Ұлы Жібек Жолы бойындағы логистикалық желіні жаңғырту.</p>
+        <div class="goal-progress">
+          <div class="goal-bar" style="--w:55%"></div>
+          <span>55%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONFERENCES ========== -->
+<section class="conferences section-white" id="conferences">
+  <div class="container">
+    <div class="section-tag" data-key="conf_tag">Іс-шаралар</div>
+    <h2 class="section-title center" data-key="conf_title">Конференциялар мен іс-шаралар</h2>
+    <div class="conf-grid">
+
+      <div class="conf-card featured" onclick="openConf('conf1')">
+        <div class="conf-badge" data-key="conf_upcoming">Жақында</div>
+        <div class="conf-date">
+          <span class="conf-day">15</span>
+          <span class="conf-month">Қыр</span>
+          <span class="conf-year">2026</span>
+        </div>
+        <div class="conf-info">
+          <div class="conf-country">🇰🇿 <span data-key="conf_kz">Алматы, Қазақстан</span></div>
+          <h3 data-key="conf1_title">ЕАЭО Жастар Форумы 2025</h3>
+          <p data-key="conf1_desc">Еуразиялық ынтымақтастықтың болашағы — жас лидерлер мен дипломаттардың халықаралық форумы.</p>
+          <div class="conf-tags">
+            <span class="tag" data-key="tag_diplomacy">Дипломатия</span>
+            <span class="tag" data-key="tag_youth">Жастар</span>
+            <span class="tag" data-key="tag_intl">Халықаралық</span>
+          </div>
+          <button class="conf-btn" data-key="conf_more">Толығырақ →</button>
+        </div>
+      </div>
+
+      <div class="conf-card" onclick="openConf('conf2')">
+        <div class="conf-date small">
+          <span class="conf-day">22</span>
+          <span class="conf-month">Қаз</span>
+          <span class="conf-year">2026</span>
+        </div>
+        <div class="conf-info">
+          <div class="conf-country">🇷🇺 <span data-key="conf_ru">Мәскеу, Ресей</span></div>
+          <h3 data-key="conf2_title">Цифрлық ЕАЭО Саммиті</h3>
+          <p data-key="conf2_desc">Бірыңғай цифрлық кеңістік жасау бойынша министрлер кездесуі.</p>
+          <button class="conf-btn" data-key="conf_more">Толығырақ →</button>
+        </div>
+      </div>
+
+      <div class="conf-card" onclick="openConf('conf3')">
+        <div class="conf-date small">
+          <span class="conf-day">08</span>
+          <span class="conf-month">Қар</span>
+          <span class="conf-year">2026</span>
+        </div>
+        <div class="conf-info">
+          <div class="conf-country">🇦🇲 <span data-key="conf_am">Ереван, Армения</span></div>
+          <h3 data-key="conf3_title">Жасыл Экономика Форумы</h3>
+          <p data-key="conf3_desc">Климат өзгерістері мен тұрақты даму мәселелері бойынша жоғары деңгейлі кеңес.</p>
+          <button class="conf-btn" data-key="conf_more">Толығырақ →</button>
+        </div>
+      </div>
+
+      <div class="conf-card" onclick="openConf('conf4')">
+        <div class="conf-date small">
+          <span class="conf-day">14</span>
+          <span class="conf-month">Жел</span>
+          <span class="conf-year">2026</span>
+        </div>
+        <div class="conf-info">
+          <div class="conf-country">🇧🇾 <span data-key="conf_by">Минск, Беларусь</span></div>
+          <h3 data-key="conf4_title">Ғылым және Инновация</h3>
+          <p data-key="conf4_desc">ЕАЭО мемлекеттерінің ғылыми-техникалық ынтымақтастығы бойынша конференция.</p>
+          <button class="conf-btn" data-key="conf_more">Толығырақ →</button>
+        </div>
+      </div>
+
+      <div class="conf-card" onclick="openConf('conf5')">
+        <div class="conf-date small">
+          <span class="conf-day">20</span>
+          <span class="conf-month">Қаң</span>
+          <span class="conf-year">2027</span>
+        </div>
+        <div class="conf-info">
+          <div class="conf-country">🇰🇬 <span data-key="conf_kg">Бішкек, Қырғызстан</span></div>
+          <h3 data-key="conf5_title">Сауда дамыту форумы</h3>
+          <p data-key="conf5_desc">Ішкі нарық дамыту, кедендік ынтымақтастық және экспорт мәселелері.</p>
+          <button class="conf-btn" data-key="conf_more">Толығырақ →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Conf Modal -->
+<div class="modal-overlay" id="confModal" onclick="closeConf()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeConf()">✕</button>
+    <div class="modal-content" id="confModalContent"></div>
+  </div>
+</div>
+
+<!-- ========== PROJECTS ========== -->
+<section class="projects section-dark" id="projects">
+  <div class="container">
+    <div class="section-tag light" data-key="proj_tag">Жобалар</div>
+    <h2 class="section-title white center" data-key="proj_title">Белсенді жобалар</h2>
+    <p class="section-sub white center" data-key="proj_sub">Платформадағы ұсынылған жобалар мен бастамалар</p>
+    <div class="proj-filter">
+      <button class="filter-btn active" data-filter="all" data-key="filter_all">Барлығы</button>
+      <button class="filter-btn" data-filter="tech" data-key="filter_tech">Технология</button>
+      <button class="filter-btn" data-filter="eco" data-key="filter_eco">Экология</button>
+      <button class="filter-btn" data-filter="edu" data-key="filter_edu">Білім</button>
+      <button class="filter-btn" data-filter="biz" data-key="filter_biz">Бизнес</button>
+    </div>
+    <div class="proj-grid" id="projGrid">
+
+      <div class="proj-card" data-cat="tech">
+        <div class="proj-header tech">
+          <span class="proj-cat-icon">💻</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="proj-country">🇰🇿 КЗ</span><span class="proj-cat" data-key="pcat_tech">Технология</span></div>
+          <h3 data-key="proj1_title">EurAI — жасанды интеллект хабы</h3>
+          <p data-key="proj1_desc">ЕАЭО мемлекеттерінде AI стартаптарын қолдайтын акселератор платформасы.</p>
+          <div class="proj-footer">
+            <div class="proj-team">
+              <span class="proj-avatar">А</span><span class="proj-avatar">Б</span><span class="proj-avatar">В</span>
+              <span class="proj-members" data-key="proj_members">12 мүше</span>
+            </div>
+            <button class="proj-join" onclick="openApply('proj1')" data-key="proj_join">Қосылу</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-cat="eco">
+        <div class="proj-header eco">
+          <span class="proj-cat-icon">🌱</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="proj-country">🇷🇺 РУ</span><span class="proj-cat" data-key="pcat_eco">Экология</span></div>
+          <h3 data-key="proj2_title">GreenEurasia — жасыл бастама</h3>
+          <p data-key="proj2_desc">Еуразия өңірінде экологиялық жобаларды үйлестіру және қаржыландыру платформасы.</p>
+          <div class="proj-footer">
+            <div class="proj-team">
+              <span class="proj-avatar">Д</span><span class="proj-avatar">Е</span>
+              <span class="proj-members" data-key="proj_members">8 мүше</span>
+            </div>
+            <button class="proj-join" onclick="openApply('proj2')" data-key="proj_join">Қосылу</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-cat="edu">
+        <div class="proj-header edu">
+          <span class="proj-cat-icon">📚</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="proj-country">🇧🇾 БЕ</span><span class="proj-cat" data-key="pcat_edu">Білім</span></div>
+          <h3 data-key="proj3_title">EduUnion — ортақ білім кеңістігі</h3>
+          <p data-key="proj3_desc">5 мемлекет университеттерін байланыстыратын академиялық ұтқырлық бағдарламасы.</p>
+          <div class="proj-footer">
+            <div class="proj-team">
+              <span class="proj-avatar">Ж</span><span class="proj-avatar">З</span><span class="proj-avatar">И</span>
+              <span class="proj-members" data-key="proj_members">24 мүше</span>
+            </div>
+            <button class="proj-join" onclick="openApply('proj3')" data-key="proj_join">Қосылу</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-cat="biz">
+        <div class="proj-header biz">
+          <span class="proj-cat-icon">💼</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="proj-country">🇦🇲 АМ</span><span class="proj-cat" data-key="pcat_biz">Бизнес</span></div>
+          <h3 data-key="proj4_title">TradeBridge — сауда көпірі</h3>
+          <p data-key="proj4_desc">Шағын және орта бизнес өкілдері үшін ЕАЭО ішкі нарығына шығу платформасы.</p>
+          <div class="proj-footer">
+            <div class="proj-team">
+              <span class="proj-avatar">К</span><span class="proj-avatar">Л</span>
+              <span class="proj-members" data-key="proj_members">17 мүше</span>
+            </div>
+            <button class="proj-join" onclick="openApply('proj4')" data-key="proj_join">Қосылу</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-cat="tech">
+        <div class="proj-header tech">
+          <span class="proj-cat-icon">🔬</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="proj-country">🇰🇬 КЗ</span><span class="proj-cat" data-key="pcat_tech">Технология</span></div>
+          <h3 data-key="proj5_title">MedEurasia — цифрлық денсаулық</h3>
+          <p data-key="proj5_desc">Телемедицина және денсаулық деректерін алмасу бойынша халықаралық платформа.</p>
+          <div class="proj-footer">
+            <div class="proj-team">
+              <span class="proj-avatar">М</span><span class="proj-avatar">Н</span><span class="proj-avatar">О</span>
+              <span class="proj-members" data-key="proj_members">9 мүше</span>
+            </div>
+            <button class="proj-join" onclick="openApply('proj5')" data-key="proj_join">Қосылу</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card add-proj" onclick="openApply('new_project')">
+        <div class="add-proj-inner">
+          <div class="add-icon">+</div>
+          <p data-key="proj_propose">Жаңа жоба ұсыну</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== VACANCIES ========== -->
+<section class="vacancies section-white" id="vacancies">
+  <div class="container">
+    <div class="section-tag" data-key="vac_tag">Жұмыс</div>
+    <h2 class="section-title" data-key="vac_title">Вакансиялар</h2>
+    <p class="section-sub" data-key="vac_sub">ЕАЭО мемлекеттерінен жұмыс орындары</p>
+
+    <div class="vac-search">
+      <input type="text" class="vac-input" id="vacSearch" data-placeholder-key="vac_search_ph" placeholder="Вакансия іздеу...">
+      <select class="vac-select" id="vacCountry">
+        <option value="" data-key="vac_all_countries">Барлық елдер</option>
+        <option value="kz">🇰🇿 Қазақстан</option>
+        <option value="ru">🇷🇺 Ресей</option>
+        <option value="by">🇧🇾 Беларусь</option>
+        <option value="am">🇦🇲 Армения</option>
+        <option value="kg">🇰🇬 Қырғызстан</option>
+      </select>
+    </div>
+
+    <div class="vac-list" id="vacList">
+
+      <div class="vac-card" data-country="kz" onclick="openVacancy('vac1')">
+        <div class="vac-left">
+          <div class="vac-org-logo">🏛️</div>
+          <div class="vac-info">
+            <h3 data-key="vac1_title">Халықаралық қатынастар маманы</h3>
+            <div class="vac-org" data-key="vac1_org">ЕАЭО Хатшылығы · Алматы</div>
+            <div class="vac-tags">
+              <span class="vtag" data-key="vtag_fulltime">Толық жұмыс</span>
+              <span class="vtag gold" data-key="vtag_remote">Гибрид</span>
+            </div>
+          </div>
+        </div>
+        <div class="vac-right">
+          <div class="vac-salary">800 000 ₸/ай</div>
+          <div class="vac-country">🇰🇿 КЗ</div>
+          <button class="vac-apply-btn" onclick="event.stopPropagation(); openVacApply('vac1')" data-key="vac_apply">Өтінім беру</button>
+        </div>
+      </div>
+
+      <div class="vac-card" data-country="ru" onclick="openVacancy('vac2')">
+        <div class="vac-left">
+          <div class="vac-org-logo">🌐</div>
+          <div class="vac-info">
+            <h3 data-key="vac2_title">IT-аналитик (цифрлық трансформация)</h3>
+            <div class="vac-org" data-key="vac2_org">Еуразиялық Комиссия · Мәскеу</div>
+            <div class="vac-tags">
+              <span class="vtag" data-key="vtag_fulltime">Толық жұмыс</span>
+              <span class="vtag blue" data-key="vtag_onsite">Кеңседе</span>
+            </div>
+          </div>
+        </div>
+        <div class="vac-right">
+          <div class="vac-salary">120 000 ₽/ай</div>
+          <div class="vac-country">🇷🇺 РУ</div>
+          <button class="vac-apply-btn" onclick="event.stopPropagation(); openVacApply('vac2')" data-key="vac_apply">Өтінім беру</button>
+        </div>
+      </div>
+
+      <div class="vac-card" data-country="by" onclick="openVacancy('vac3')">
+        <div class="vac-left">
+          <div class="vac-org-logo">📊</div>
+          <div class="vac-info">
+            <h3 data-key="vac3_title">Экономикалық зерттеулер аналитигі</h3>
+            <div class="vac-org" data-key="vac3_org">ЕАЭО Зерттеу орталығы · Минск</div>
+            <div class="vac-tags">
+              <span class="vtag" data-key="vtag_fulltime">Толық жұмыс</span>
+              <span class="vtag green" data-key="vtag_remote2">Қашықтан</span>
+            </div>
+          </div>
+        </div>
+        <div class="vac-right">
+          <div class="vac-salary">3 500 BYR/ай</div>
+          <div class="vac-country">🇧🇾 БЕ</div>
+          <button class="vac-apply-btn" onclick="event.stopPropagation(); openVacApply('vac3')" data-key="vac_apply">Өтінім беру</button>
+        </div>
+      </div>
+
+      <div class="vac-card" data-country="am" onclick="openVacancy('vac4')">
+        <div class="vac-left">
+          <div class="vac-org-logo">⚖️</div>
+          <div class="vac-info">
+            <h3 data-key="vac4_title">Заңгер (халықаралық сауда құқығы)</h3>
+            <div class="vac-org" data-key="vac4_org">ЕАЭО Апелляциялық сот · Ереван</div>
+            <div class="vac-tags">
+              <span class="vtag" data-key="vtag_fulltime">Толық жұмыс</span>
+              <span class="vtag blue" data-key="vtag_onsite">Кеңседе</span>
+            </div>
+          </div>
+        </div>
+        <div class="vac-right">
+          <div class="vac-salary">450 000 AMD/ай</div>
+          <div class="vac-country">🇦🇲 АМ</div>
+          <button class="vac-apply-btn" onclick="event.stopPropagation(); openVacApply('vac4')" data-key="vac_apply">Өтінім беру</button>
+        </div>
+      </div>
+
+      <div class="vac-card" data-country="kg" onclick="openVacancy('vac5')">
+        <div class="vac-left">
+          <div class="vac-org-logo">🎓</div>
+          <div class="vac-info">
+            <h3 data-key="vac5_title">Жастар бағдарламалары координаторы</h3>
+            <div class="vac-org" data-key="vac5_org">ЕАЭО Жастар кеңесі · Бішкек</div>
+            <div class="vac-tags">
+              <span class="vtag" data-key="vtag_parttime">Жарты ставка</span>
+              <span class="vtag gold" data-key="vtag_remote">Гибрид</span>
+            </div>
+          </div>
+        </div>
+        <div class="vac-right">
+          <div class="vac-salary">55 000 KGS/ай</div>
+          <div class="vac-country">🇰🇬 КЖ</div>
+          <button class="vac-apply-btn" onclick="event.stopPropagation(); openVacApply('vac5')" data-key="vac_apply">Өтінім беру</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Vacancy Detail Modal -->
+<div class="modal-overlay" id="vacModal" onclick="closeVacModal()">
+  <div class="modal-box wide" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeVacModal()">✕</button>
+    <div class="modal-content" id="vacModalContent"></div>
+  </div>
+</div>
+
+<!-- Vacancy Apply Modal -->
+<div class="modal-overlay" id="vacApplyModal" onclick="closeVacApply()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeVacApply()">✕</button>
+    <div class="modal-content">
+      <h2 data-key="apply_title">Өтінім беру</h2>
+      <p data-key="apply_sub">Байланыс ботымен сөйлесу арқылы өтінім беруге болады немесе форманы толтырыңыз.</p>
+      <div class="apply-form">
+        <input type="text" class="form-input" data-placeholder-key="apply_name" placeholder="Аты-жөніңіз">
+        <input type="email" class="form-input" data-placeholder-key="apply_email" placeholder="Email">
+        <input type="text" class="form-input" data-placeholder-key="apply_country" placeholder="Мемлекет">
+        <textarea class="form-input" rows="4" data-placeholder-key="apply_msg" placeholder="Хабарлама..."></textarea>
+        <button class="btn btn-gold" onclick="submitApply()" data-key="apply_submit">Жіберу</button>
+        <button class="btn btn-outline" onclick="openChatBot(); closeVacApply();" data-key="apply_bot">Ботқа жазу</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== VOLUNTEERS ========== -->
+<section class="volunteers section-light" id="volunteers">
+  <div class="container">
+    <div class="section-tag" data-key="vol_tag">Волонтерлық</div>
+    <h2 class="section-title" data-key="vol_title">Волонтерлар үшін жобалар</h2>
+    <div class="vol-grid">
+
+      <div class="vol-card">
+        <div class="vol-img">🌍</div>
+        <div class="vol-body">
+          <div class="vol-country">🇰🇿 Қазақстан</div>
+          <h3 data-key="vol1_title">Экологиялық акциялар</h3>
+          <p data-key="vol1_desc">Табиғатты тазалау, ағаш отырғызу және экологиялық білім беру акциялары.</p>
+          <div class="vol-info">
+            <span>📅 <span data-key="vol1_date">Маусым–Тамыз 2025</span></span>
+            <span>👥 <span data-key="vol1_slots">50 орын</span></span>
+          </div>
+          <button class="vol-btn" onclick="openApply('vol1')" data-key="vol_register">Тіркелу</button>
+        </div>
+      </div>
+
+      <div class="vol-card">
+        <div class="vol-img">📖</div>
+        <div class="vol-body">
+          <div class="vol-country">🇷🇺 Ресей</div>
+          <h3 data-key="vol2_title">Білім беру лагері</h3>
+          <p data-key="vol2_desc">Ауылдық жерлердегі балаларға цифрлық сауаттылық және тіл үйрету бағдарламасы.</p>
+          <div class="vol-info">
+            <span>📅 <span data-key="vol2_date">Шілде 2025</span></span>
+            <span>👥 <span data-key="vol2_slots">30 орын</span></span>
+          </div>
+          <button class="vol-btn" onclick="openApply('vol2')" data-key="vol_register">Тіркелу</button>
+        </div>
+      </div>
+
+      <div class="vol-card">
+        <div class="vol-img">🏥</div>
+        <div class="vol-body">
+          <div class="vol-country">🇦🇲 Армения</div>
+          <h3 data-key="vol3_title">Денсаулық акциялары</h3>
+          <p data-key="vol3_desc">Ауылдық аймақтарда медициналық тексеру және алдын алу шараларын ұйымдастыру.</p>
+          <div class="vol-info">
+            <span>📅 <span data-key="vol3_date">Тамыз 2025</span></span>
+            <span>👥 <span data-key="vol3_slots">20 орын</span></span>
+          </div>
+          <button class="vol-btn" onclick="openApply('vol3')" data-key="vol_register">Тіркелу</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== DIPLOMATS ========== -->
+<section class="diplomats section-dark" id="diplomats">
+  <div class="container">
+    <div class="section-tag light" data-key="dip_tag">Практика</div>
+    <h2 class="section-title white" data-key="dip_title">Жас дипломаттар мен саясаткерлер</h2>
+    <p class="section-sub white" data-key="dip_sub">ЕАЭО мекемелерінде практика өту мүмкіндіктері</p>
+    <div class="dip-grid">
+
+      <div class="dip-card">
+        <div class="dip-icon">🏛️</div>
+        <h3 data-key="dip1_title">Еуразиялық Комиссия</h3>
+        <p data-key="dip1_org">Мәскеу, Ресей Федерациясы</p>
+        <ul class="dip-list">
+          <li data-key="dip1_l1">Саяси кеңесші практикасы</li>
+          <li data-key="dip1_l2">Экономикалық талдау бөлімі</li>
+          <li data-key="dip1_l3">Халықаралық ынтымақтастық</li>
+        </ul>
+        <div class="dip-duration"><span data-key="dip_dur">Ұзақтығы:</span> 3–6 ай</div>
+        <button class="dip-btn" onclick="openApply('dip1')" data-key="dip_apply">Өтінім беру</button>
+      </div>
+
+      <div class="dip-card featured-dip">
+        <div class="dip-badge" data-key="dip_hot">Ыстық</div>
+        <div class="dip-icon">🌍</div>
+        <h3 data-key="dip2_title">ЕАЭО Жастар Кеңесі</h3>
+        <p data-key="dip2_org">Алматы, Бішкек, Ереван</p>
+        <ul class="dip-list">
+          <li data-key="dip2_l1">Жастар саясатын жасау</li>
+          <li data-key="dip2_l2">Халықаралық форумдарға қатысу</li>
+          <li data-key="dip2_l3">Менторлық бағдарлама</li>
+        </ul>
+        <div class="dip-duration"><span data-key="dip_dur">Ұзақтығы:</span> 6–12 ай</div>
+        <button class="dip-btn gold-btn" onclick="openApply('dip2')" data-key="dip_apply">Өтінім беру</button>
+      </div>
+
+      <div class="dip-card">
+        <div class="dip-icon">⚖️</div>
+        <h3 data-key="dip3_title">ЕАЭО Сот</h3>
+        <p data-key="dip3_org">Минск, Беларусь</p>
+        <ul class="dip-list">
+          <li data-key="dip3_l1">Халықаралық сауда дауларын шешу</li>
+          <li data-key="dip3_l2">Заң актілерін талдау</li>
+          <li data-key="dip3_l3">Кейс-стади жасау</li>
+        </ul>
+        <div class="dip-duration"><span data-key="dip_dur">Ұзақтығы:</span> 3 ай</div>
+        <button class="dip-btn" onclick="openApply('dip3')" data-key="dip_apply">Өтінім беру</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== ЦИФРЛЫҚ ИНТЕГРАЦИЯ ========== -->
+<section class="digital section-light" id="digital">
+  <div class="container">
+    <div class="section-tag" data-key="dig_tag">Цифрлық интеграция</div>
+    <h2 class="section-title center" data-key="dig_title">Цифрлық интеграция бөлімі</h2>
+    <p class="section-sub center" data-key="dig_sub">Мүше мемлекеттердің IT-жобалары, цифрлық стратегиялары және инновациялық бастамалары</p>
+    <div class="dig-grid">
+      <div class="dig-card">
+        <div class="dig-icon">💻</div>
+        <h3 data-key="dig1_title">IT-жобалар хабы</h3>
+        <p data-key="dig1_desc">5 мемлекеттің IT секторы арасындағы жобаларды үйлестіру және бірлескен әзірлеу платформасы.</p>
+        <div class="dig-countries"><span>🇰🇿</span><span>🇷🇺</span><span>🇧🇾</span><span>🇦🇲</span><span>🇰🇬</span></div>
+      </div>
+      <div class="dig-card featured-dig">
+        <div class="dig-icon">🗺️</div>
+        <h3 data-key="dig2_title">Цифрлық стратегиялар картасы</h3>
+        <p data-key="dig2_desc">Әр мемлекеттің цифрлық трансформация жоспарлары мен іске асырылған жобалары бір жерде.</p>
+        <div class="dig-progress-list">
+          <div class="dig-row"><span>🇰🇿 Қазақстан</span><div class="dig-bar"><div style="width:82%"></div></div><span>82%</span></div>
+          <div class="dig-row"><span>🇷🇺 Ресей</span><div class="dig-bar"><div style="width:76%"></div></div><span>76%</span></div>
+          <div class="dig-row"><span>🇧🇾 Беларусь</span><div class="dig-bar"><div style="width:70%"></div></div><span>70%</span></div>
+          <div class="dig-row"><span>🇦🇲 Армения</span><div class="dig-bar"><div style="width:65%"></div></div><span>65%</span></div>
+          <div class="dig-row"><span>🇰🇬 Қырғызстан</span><div class="dig-bar"><div style="width:58%"></div></div><span>58%</span></div>
+        </div>
+      </div>
+      <div class="dig-card">
+        <div class="dig-icon">🚀</div>
+        <h3 data-key="dig3_title">Инновациялық бастамалар</h3>
+        <p data-key="dig3_desc">Жасанды интеллект, блокчейн, IoT және цифрлық мемлекеттік қызметтер саласындағы бірлескен жобалар.</p>
+        <div class="dig-countries"><span>🇰🇿</span><span>🇷🇺</span><span>🇧🇾</span><span>🇦🇲</span><span>🇰🇬</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== НЕГЕ МАҢЫЗДЫ ========== -->
+<section class="why-important section-dark" id="why">
+  <div class="container">
+    <div class="section-tag light" data-key="why_tag">Маңыздылығы</div>
+    <h2 class="section-title white center" data-key="why_title">Неге «ЕАЭО Platform» маңызды?</h2>
+    <p class="section-sub white center" data-key="why_sub">Цифрлық интеграция — болашақтың экономикасы</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-num">01</div>
+        <div class="why-icon">🌐</div>
+        <h3 data-key="why1_title">Бірыңғай цифрлық кеңістік</h3>
+        <p data-key="why1_desc">183 миллион адамды қамтитын ортақ цифрлық экономика кеңістігі — әлемдегі ең ірі интеграциялық жобалардың бірі.</p>
+      </div>
+      <div class="why-card highlight-why">
+        <div class="why-num">02</div>
+        <div class="why-icon">💰</div>
+        <h3 data-key="why2_title">Экономикалық артықшылықтар</h3>
+        <p data-key="why2_desc">Цифрлық интеграция ЖІӨ-ні 1,5–2% өсіруі мүмкін. Электрондық сауда, цифрлық қаржы, e-gov — барлығы бір платформада.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">03</div>
+        <div class="why-icon">🤝</div>
+        <h3 data-key="why3_title">Халықаралық ынтымақтастық</h3>
+        <p data-key="why3_desc">5 мемлекеттің жас мамандары, стартаптары және ғалымдары арасындағы тікелей байланыс арнасы.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">04</div>
+        <div class="why-icon">🎓</div>
+        <h3 data-key="why4_title">Жастар мүмкіндіктері</h3>
+        <p data-key="why4_desc">Тағылымдамалар, вакансиялар, волонтерлық — жас буынға арналған ЕАЭО аясындағы нақты мансаптық жол.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">05</div>
+        <div class="why-icon">🔒</div>
+        <h3 data-key="why5_title">Деректер қауіпсіздігі</h3>
+        <p data-key="why5_desc">Мүше мемлекеттер арасындағы деректер алмасуда ортақ стандарттар мен киберқауіпсіздік нормалары.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">06</div>
+        <div class="why-icon">📈</div>
+        <h3 data-key="why6_title">Өлшенетін нәтиже</h3>
+        <p data-key="why6_desc">Платформа арқылы іске асырылған 124+ жоба, 341+ волонтер, 89+ вакансия — нақты сандар мен нәтижелер.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== СТАРТАП ХАБЫ ========== -->
+<section class="startup section-light" id="startup">
+  <div class="container">
+    <div class="section-tag" data-key="start_tag">Стартаптар</div>
+    <h2 class="section-title center" data-key="start_title">Стартап & Инновация хабы</h2>
+    <p class="section-sub center" data-key="start_sub">ЕАЭО аясында өз идеяңды жобаға айналдыр</p>
+    <div class="start-grid">
+      <div class="start-card">
+        <div class="start-icon">💡</div>
+        <h3 data-key="start1_title">Идея ұсыну</h3>
+        <p data-key="start1_desc">Стартапыңды немесе əлеуметтік жобаңды платформаға тіркеп, ЕАЭО инвесторлары мен менторлық желісіне қол жеткіз.</p>
+        <button class="start-btn" onclick="openApply('startup1')" data-key="start_btn">Идея ұсыну →</button>
+      </div>
+      <div class="start-card featured-start">
+        <div class="start-badge" data-key="start_hot">Танымал</div>
+        <div class="start-icon">🏆</div>
+        <h3 data-key="start2_title">Еуразия Питч-байқауы</h3>
+        <p data-key="start2_desc">Жыл сайынғы халықаралық стартап байқауы. Жеңімпаздарға гранттар, акселерация және ЕАЭО нарығына шығу мүмкіндігі.</p>
+        <div class="start-prize">🥇 $50,000 грант</div>
+        <button class="start-btn gold-btn" onclick="openApply('startup2')" data-key="start_apply">Қатысу →</button>
+      </div>
+      <div class="start-card">
+        <div class="start-icon">🔬</div>
+        <h3 data-key="start3_title">Ғылыми зерттеулер</h3>
+        <p data-key="start3_desc">5 мемлекеттің университеттері мен зерттеу орталықтарымен бірлескен ғылыми жобалар жүргізу мүмкіндігі.</p>
+        <button class="start-btn" onclick="openApply('startup3')" data-key="start_btn">Қосылу →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NEWS ========== -->
+<section class="news section-white" id="news">
+  <div class="container">
+    <div class="section-tag" data-key="news_tag">Жаңалықтар</div>
+    <h2 class="section-title" data-key="news_title">Соңғы жаңалықтар</h2>
+    <div class="news-grid" id="newsGrid">
+      <div class="news-loading"><div class="spinner"></div><span data-key="loading">Жүктелуде...</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18" stroke="#C9A84C" stroke-width="1.5"/>
+        <circle cx="20" cy="20" r="12" stroke="#C9A84C" stroke-width="1"/>
+        <path d="M20 2 L20 38 M2 20 L38 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+      </svg>
+      <div>
+        <div class="footer-logo-text" data-key="logo_main">ЕАЭО Платформасы</div>
+        <div class="footer-logo-sub" data-key="footer_slogan">Бірге дамимыз</div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#about" data-key="nav_about">Біз туралы</a>
+      <a href="#conferences" data-key="nav_conferences">Конференциялар</a>
+      <a href="#projects" data-key="nav_projects">Жобалар</a>
+      <a href="#vacancies" data-key="nav_vacancies">Вакансиялар</a>
+      <a href="#volunteers" data-key="nav_volunteers">Волонтерлар</a>
+      <a href="#diplomats" data-key="nav_diplomats">Жас дипломаттар</a>
+    </div>
+    <div class="footer-countries">
+      <span>🇰🇿</span><span>🇷🇺</span><span>🇧🇾</span><span>🇦🇲</span><span>🇰🇬</span>
+    </div>
+    <div class="footer-copy" data-key="footer_copy">© 2025 ЕАЭО Платформасы. Барлық құқықтар қорғалған.</div>
+  </div>
+</footer>
+
+<!-- Apply Modal -->
+<div class="modal-overlay" id="applyModal" onclick="closeApply()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeApply()">✕</button>
+    <div class="modal-content">
+      <h2 data-key="apply_title">Өтінім беру</h2>
+      <p data-key="apply_sub">Форманы толтырыңыз немесе ботқа жазыңыз.</p>
+      <div class="apply-form">
+        <input type="text" class="form-input" data-placeholder-key="apply_name" placeholder="Аты-жөніңіз">
+        <input type="email" class="form-input" data-placeholder-key="apply_email" placeholder="Email">
+        <textarea class="form-input" rows="4" data-placeholder-key="apply_msg" placeholder="Хабарлама..."></textarea>
+        <button class="btn btn-gold" onclick="submitApply()" data-key="apply_submit">Жіберу</button>
+        <button class="btn btn-outline" onclick="openChatBot(); closeApply();" data-key="apply_bot">Ботқа жазу</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== CHAT BOT ========== -->
+<div class="chat-bubble" id="chatBubble" onclick="openChatBot()">
+  <span class="chat-icon">💬</span>
+  <span class="chat-label" data-key="chat_label">Бот</span>
+  <span class="chat-notification" id="chatNotif">1</span>
+</div>
+
+<div class="chatbot-panel" id="chatPanel">
+  <div class="chat-header">
+    <div class="chat-header-left">
+      <div class="chat-avatar">🤖</div>
+      <div>
+        <div class="chat-name" data-key="bot_name">ЕАЭО Ассистент</div>
+        <div class="chat-status">
+          <span class="status-dot"></span>
+          <span data-key="bot_online">Желіде</span>
+        </div>
+      </div>
+    </div>
+    <button class="chat-close-btn" onclick="closeChatBot()">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble-msg" data-key="bot_greet">Сәлеметсіз бе! Мен ЕАЭО платформасының ассистентімін. Сізге қалай көмектесе аламын?</div>
+    </div>
+    <div class="chat-quick-replies" id="quickReplies">
+      <button class="quick-reply" onclick="sendQuick('vacancies')" data-key="qr_vac">Вакансиялар</button>
+      <button class="quick-reply" onclick="sendQuick('projects')" data-key="qr_proj">Жобалар</button>
+      <button class="quick-reply" onclick="sendQuick('internship')" data-key="qr_intern">Практика</button>
+      <button class="quick-reply" onclick="sendQuick('volunteer')" data-key="qr_vol">Волонтерлық</button>
+    </div>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" class="chat-input" id="chatInput" data-placeholder-key="chat_input_ph" placeholder="Хабарлама жазыңыз..." onkeydown="if(event.key==='Enter') sendChat()">
+    <button class="chat-send" onclick="sendChat()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
